@@ -7,10 +7,17 @@ with open("README.MD","r", encoding="utf-8") as f:
 __version__ = "0.0.0"
 
 
+<<<<<<< HEAD
 REPO_NAME = "Credit-Card-Default-Prediction-Project-Pwskills"
 AUTHOR_USER_NAME = "techfreakydeepak"
 SRC_REPO = "ccdp"
 AUTHOR_EMAIL = "itsdeepaksingh00@gmail.com"
+=======
+REPO_NAME = "Research_Deployment_Practices"
+AUTHOR_USER_NAME = "Govindkv"
+SRC_REPO = "ccdp"
+AUTHOR_EMAIL = "Govind26663355@gmail.com"
+>>>>>>> c0b702e64eacf8a985bbee8b4d146d9500f748da
 
 setuptools.setup(
     name = SRC_REPO,
